@@ -1,0 +1,6 @@
+{
+  "name": "BumiLaras",
+  "description": "Premium Indonesian Coconut Charcoal and Derivates exporter specializing in traceability, high quality, and sustainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
